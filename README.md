@@ -3,7 +3,7 @@
 
 ---
 
-## Э Troubleshooting & Journal Highlights
+## Troubleshooting & Journal Highlights
 
 Briefly describe the most significant technical error or issue encountered during this milestone and how it was resolved:
 
@@ -13,7 +13,7 @@ Briefly describe the most significant technical error or issue encountered durin
 
 ---
 
-## � Video Presentation Self-Check
+## Video Presentation Self-Check
 
 - [ ] Video length is strictly between 5 and 8 minutes.
 - [ ] Webcam is enabled during introduction and conclusion.
@@ -22,7 +22,7 @@ Briefly describe the most significant technical error or issue encountered durin
 
 ---
 
-## И Student Declaration
+## Student Declaration
 
 I declare that all technical configurations, automation scripts, journal entries, and video presentations submitted in this Pull Request represent my own individual work in accordance with institutional academic integrity policies.
 
